@@ -30,7 +30,7 @@ function App(){
   return(
     <div className = "App">
       <header>
-      <h1 clasName = "title">Task Focus</h1>
+      <h1 clasName = "title">Daily Pulse</h1>
       <p className = "tagline"> Our friendly TaskManager</p>
       </header>
       <Taskform addTask = {addTask}/>
